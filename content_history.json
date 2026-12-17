@@ -1,0 +1,43 @@
+{
+ "reels": [
+  {
+   "number": 1,
+   "project": "NOVA — Particle Universe",
+   "hook": "ONE PROMPT. A WHOLE UNIVERSE."
+  },
+  {
+   "number": 2,
+   "project": "CrackTime — Password Crack-Time Visualizer",
+   "hook": "HACKED IN 0 SECONDS."
+  },
+  {
+   "number": 3,
+   "project": "HoloCards — 3D Holographic Card",
+   "hook": "THIS ISN'T A VIDEO."
+  },
+  {
+   "number": 4,
+   "project": "MicroLab — 3 UI Effects",
+   "hook": "3 AI-BUILT UI EFFECTS. WAIT FOR #1",
+   "teaser_delivered": "Reel #5 = a game"
+  },
+  {
+   "number": 5,
+   "project": "STARFALL v2 — arcade game with power-ups, comets, combos + 11-line autopilot",
+   "hook": "AI BUILT A GAME. BEAT THE BOT: 4,060",
+   "tech": [
+    "HTML",
+    "JavaScript Canvas 2D"
+   ],
+   "hashtags": [
+    "#AICoding",
+    "#GameDev",
+    "#JavaScript",
+    "#IndieDev",
+    "#WebDevelopment"
+   ],
+   "teaser": "Reel #6 = GlassGen, a CSS tool devs will steal"
+  }
+ ],
+ "next_planned": "GlassGen — glassmorphism CSS generator (draft code exists)"
+}

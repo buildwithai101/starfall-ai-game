@@ -1,0 +1,17 @@
+{
+  "name": "starfall-ai-game-reel5",
+  "version": "1.0.0",
+  "description": "Reel #5 — STARFALL: a tiny browser game with an autopilot bot + frame-exact video renderer",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "setup": "pip install -r requirements.txt && python3 -m playwright install chromium",
+    "serve": "python3 -m http.server 8769",
+    "events": "python3 video/export_events.py",
+    "render": "python3 video/render.py 0 900",
+    "music": "cd video && python3 make_music.py",
+    "cover": "python3 video/make_cover.py",
+    "all": "bash scripts/build_reel.sh"
+  },
+  "dependencies": {}
+}

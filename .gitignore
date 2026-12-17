@@ -1,0 +1,9 @@
+video/frames/
+video/music.wav
+video/*.mp4
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.log
